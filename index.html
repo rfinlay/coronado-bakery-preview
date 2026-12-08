@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#fbf5e9; --paper:#fffaf0; --crust:#c98a3a; --crust-d:#a86c24;
+    --cream:#fbf5e9; --paper:#fffaf0; --crust:#c98a3a; --crust-d:#8a5518;
     --cherry:#9b2335; --cherry-d:#7a1a29; --cocoa:#3b2a20; --muted:#6d5a4c; --line:#eadcc3;
   }
   *{box-sizing:border-box}
@@ -29,9 +29,11 @@
 
   .topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0}
   .brand{font-family:"Lora",serif;font-weight:700;font-size:18px;color:var(--cherry);text-decoration:none}
-  .lang{display:inline-flex;border:1.5px solid var(--crust);border-radius:30px;overflow:hidden;background:var(--paper)}
+  .lang{display:inline-flex;border:1.5px solid var(--crust);border-radius:30px;background:var(--paper)}
+  .lang button{border-radius:30px}
+  .lang button:focus-visible{outline-offset:-3px}
   .lang button{border:0;background:transparent;font:inherit;font-weight:800;font-size:13px;letter-spacing:1px;padding:7px 14px;cursor:pointer;color:var(--crust-d)}
-  .lang button[aria-pressed="true"]{background:var(--crust);color:#fff}
+  .lang button[aria-pressed="true"]{background:var(--crust-d);color:#fff}
 
   .hero{position:relative;text-align:center;padding:40px 0 48px;
     background:
